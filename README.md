@@ -1,1 +1,421 @@
-# Santos-funtebol-clube
+ Clube</title>
+<header>
+
+<header>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Santos_Logo.png"
+class="logo">
+
+<h1>SANTOS FUTEBOL CLUBE</h1>
+
+<p>⚽ O Clube da Vila Belmiro ⚽</p>
+
+</header>
+
+</header>
+
+ 
+    <style>
+        *{
+            margin:0;
+            padding:0;<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santos Futebol
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#222;
+        }
+
+        header{
+            background:#000;
+            color:#fff;
+            text-align:center;
+            padding:30px;
+        }
+
+        nav{
+            background:#444;
+            text-align:center;
+            padding:12px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        section{
+            background:white;
+            width:85%;
+            margin:25px auto;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,.15);
+        }
+
+        h2{
+            color:#000;
+            margin-bottom:15px;
+        }
+
+        .jogadores{
+            display:flex;
+            justify-content:space-around;
+            flex-wrap:wrap;
+            gap:15px;
+        }
+
+        .card{
+            background:#ececec;
+            padding:20px;
+            border-radius:10px;
+            width:180px;
+            text-align:center;
+            font-weight:bold;
+        }
+
+        button{
+            background:black;
+            color:white;
+            border:none;
+            padding:15px 30px;
+            font-size:18px;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#444;
+        }
+
+        footer{
+            background:#000;
+            color:white;
+            text-align:center;
+            padding:25px;
+            margin-top:30px;
+        }
+        img{
+            width: 190px;
+            
+        }
+        
+    </style>
+</head>
+
+<body>
+
+<header>
+  
+</header>
+
+<nav>
+    <a href="#historia">História</a>
+    <a href="#jogo">Próximo Jogo</a>
+    <a href="#elenco">Elenco</a>
+    <a href="#titulos">Títulos</a>
+</nav>
+
+<section id="historia">
+    <h2>Sobre o Santos FC</h2>
+
+    <p>
+        O Santos Futebol Clube é um dos maiores clubes do Brasil e do mundo.
+        Fundado em 14 de abril de 1912, tornou-se conhecido internacionalmente
+        pelas conquistas históricas e por revelar grandes jogadores,
+        como Pelé e Neymar Jr.
+    </p>
+</section>
+
+<section id="jogo">
+    <h2>Próximo Jogo</h2>
+
+    <h3>Santos x Botafogo</h3>
+
+    <p><strong>Data:</strong> 16/07/2026</p>
+
+    <p><strong>Horário:</strong> 19h30</p>
+</section>
+
+<section id="elenco">
+    <h2>Jogadores em Destaque</h2>
+
+    <div class="jogadores">
+        <div class="card">Neymar Jr.</div>
+        <div class="card">Thaciano</div>
+        <div class="card">Pelé</div>
+    </div>
+</section>
+
+<section style="text-align:center;">
+    <button>Comprar Ingresso</button>
+</section>
+
+<footer id="titulos">
+    <h2>Títulos Históricos</h2>
+
+    <p>
+        🏆 2 Mundiais (1962 e 1963)
+    </p>
+
+    <p>
+        🏆 3 Copas Libertadores (1962, 1963 e 2011)
+    </p>
+
+    <p>
+        🏆 8 Campeonatos Brasileiros
+    </p>
+
+    <p>
+        🏆 22 Campeonatos Paulistas
+    </p>
+
+    <br>
+
+    <p>&copy; 2026 - Santos Futebol Clube</p>
+</footer>
+
+</body>
+</html>
+<section id="elenco">
+    <h2>Jogadores em Destaque</h2>
+
+    <div class="jogadores">
+
+        <div class="card">
+            <h3>Neymar Jr.</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCPmwOfreN0A7Va_K_qVmSZffxfNkHBseGBEUnjhTDPXFFFS4ksxdZouKk&s=10"  >
+            <p>
+                Revelado nas categorias de base do Santos FC, Neymar estreou
+                
+                como profissional em 2009. Com sua habilidade e criatividade,
+                conquistou a Copa do Brasil, a Libertadores de 2011 e tornou-se
+                um dos maiores ídolos da história recente do clube.
+            </p>
+            
+        </div>
+
+        <div class="card">
+        
+            <h3>Thaciano.</h3>
+            <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSprvl8M8lLeZBZ_ZldSA352kTx4AzzVJqlDVykFyGM3618YEKqlV4irdH1&s=10  >
+            <p>
+                Thaciano é um jogador versátil, capaz de atuar no meio-campo e
+                no ataque. Conhecido pela dedicação e entrega em campo, tornou-se
+                uma peça importante pela experiência e liderança.
+            </p>
+        </div>
+
+        <div class="card">
+           
+            
+            <h3>pelé.</h3>
+           <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSmRIt9BHElIQiWU92y2aviWrRVF_X_xjYNQ_2xTQjF57pbuVCOsWGM8g&s=10"
+            <p>
+              Pelé (1940–2022), nome completo Edson Arantes do Nascimento, foi um dos maiores jogadores de futebol da história. Nasceu em Três Corações, em 23 de outubro de 1940, e destacou-se desde jovem no Santos Futebol Clube. Pela seleção brasileira, conquistou três Copas do Mundo FIFA (1958, 1962 e 1970), feito único entre os jogadores.
+
+
+
+            </p>
+            
+            
+        </div>
+<section>
+<h2>🌟 Momentos Históricos</h2>
+
+<div class="jogadores">
+
+<div class="card">
+<h3>👑 Pelé</h3>
+<p>Maior ídolo da história do Santos, campeão mundial pelo clube.</p>
+</div>
+
+
+<div class="card">
+<h3>🔥 Neymar</h3>
+<p>Craque revelado na Vila Belmiro e campeão da Libertadores 2011.</p>
+</div>
+
+
+<div class="card">
+<h3>🏟 Vila Belmiro</h3>
+<p>O estádio que virou símbolo do futebol brasileiro.</p>
+</div>
+
+</div>
+</section>
+
+
+
+
+
+<nav>
+    <a href="#historia">História</a>
+    <a href="#elenco">Elenco</a>
+    <a href="#jogos">Jogos</a>
+    <a href="#noticias">Notícias</a>
+    <a href="#titulos">Títulos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="noticias">
+
+<h2>📰 Últimas Notícias</h2>
+
+<div class="jogadores">
+
+<div class="card">
+<h3>Santos vence grande partida</h3>
+<p>
+O Peixe segue preparado para os próximos desafios da temporada.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Meninos da Vila em destaque</h3>
+<p>
+Categorias de base revelam novos talentos para o futebol.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Sereias da Vila</h3>
+<p>
+Equipe feminina busca novas conquistas para o clube.
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+<section id="jogos">
+
+<h2>⚽ Jogos do Santos</h2>
+
+<div class="jogadores">
+
+<div class="card">
+<h3>Sudamericana</h3>
+<p>
+Santos x Universidad Central
+</p>
+<p>
+📅 21/07 - 21h30
+</p>
+</div>
+
+
+<div class="card">
+<h3>Brasileirão</h3>
+<p>
+Santos x Chapecoense
+</p>
+<p>
+📅 25/07 - 18h30
+</p>
+</div>
+
+
+<div class="card">
+<h3>Próximo desafio</h3>
+<p>
+Santos buscando mais uma vitória.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="titulos">
+
+<h2>🏆 Nossas Conquistas</h2>
+
+<div class="jogadores">
+
+<div class="card">
+<h3>Libertadores</h3>
+<p>
+1962 • 1963 • 2011
+</p>
+</div>
+
+
+<div class="card">
+<h3>Mundial Interclubes</h3>
+<p>
+1962 • 1963
+</p>
+</div>
+
+
+<div class="card">
+<h3>Brasileirão</h3>
+<p>
+1961 • 1962 • 1963 • 1964
+<br>
+1965 • 1968 • 2002 • 2004
+</p>
+</div>
+
+
+<div class="card">
+<h3>Gols Históricos</h3>
+<p>
+⚽ +13 mil gols marcados
+</p>
+</div>
+
+
+</div>
+
+</section>
+
+<section id="contato" style="text-align:center">
+
+<h2>📱 Siga o Santos</h2>
+
+<p>
+Instagram • Facebook • YouTube • TikTok • X
+</p>
+
+<br>
+
+<button>
+Entrar em contato
+</button>
+
+</section>
+
+
+.card h3{
+    color:#000;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.5;
+}
+
+
+section h2{
+    border-left:8px solid black;
+    padding-left:10px;
+}
+
+
+
+
